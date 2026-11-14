@@ -2,6 +2,8 @@
 
 # Turkish Chat Support
 
+FFXIV's font has no ğ, Ğ, ş, ı or İ and draws them as `=`. This Dalamud plugin turns them into g, G, s, i and I as you type and send, and fixes the same letters in other Turkish players' messages and speech bubbles on your screen.
+
 ## Installation (custom repository)
 
 1. Open the Dalamud Settings menu in game, either by typing `/xlsettings` in chat or with the Settings button at the bottom of the Plugin Installer.
